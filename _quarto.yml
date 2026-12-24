@@ -7,19 +7,25 @@ website:
   favicon: /images/sm_logo.png
   google-analytics: "G-3ZQ33TPE3P"
   navbar:
-    title: "sudo_masochist"
+    title: "quantrarian_"
     #TODO: change to false and is possible to have a gif
     #logo: images/test_gig.gif
     right:
       #- about.qmd
-      - icon: github
-        href: https://github.com/sudo-masochist/
+      - icon: substack
+        href: https://sudomasochist.substack.com/
         target: _blank
       - icon: reddit
         href: https://www.reddit.com/user/sudo_masochist/
         target: _blank
-      - icon: substack
-        href: https://sudomasochist.substack.com/
+      - icon: github
+        href: https://github.com/sudo-masochist/
+        target: _blank
+      - icon: twitter
+        href: https://x.com/quantrarian_/
+        target: _blank
+      - icon: instagram
+        href: https://www.instagram.com/quantrarian_/
         target: _blank
 format:
   html:

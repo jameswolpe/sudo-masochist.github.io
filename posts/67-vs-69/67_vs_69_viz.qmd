@@ -1,6 +1,6 @@
 ---
 title: "The Internet Has a New Favorite Number: 67 Has Eclipsed 69 in Search Popularity"
-author: "sudo_masochist"
+author: "quantrarian_"
 date: "2025-11-2"
 categories: [dataisbeautiful, media, pop culture]
 image: "67_vs_69.png"
