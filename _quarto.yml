@@ -7,7 +7,7 @@ website:
   favicon: /images/sm_logo.png
   google-analytics: "G-3ZQ33TPE3P"
   navbar:
-    title: "sudo_masochist"
+    title: "quantrarian_"
     #TODO: change to false and is possible to have a gif
     #logo: images/test_gig.gif
     right:
@@ -22,10 +22,10 @@ website:
         href: https://github.com/sudo-masochist/
         target: _blank
       - icon: twitter
-        href: https://twitter.com/sudo_masochist/
+        href: https://x.com/quantrarian_/
         target: _blank
       - icon: instagram
-        href: https://www.instagram.com/sudo_masochist/
+        href: https://www.instagram.com/quantrarian_/
         target: _blank
 format:
   html:
